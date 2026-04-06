@@ -11,7 +11,7 @@ print(a)
 
 # %%
 b = np.array(([5,3],[1,7],[2,4]))
-c = a + b
+c = a - b
 print(c)
 
 
